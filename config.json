@@ -1,0 +1,49 @@
+{
+    "jobs": [
+        {
+            "name": "Data for Onkel Hans",
+            "sources": [
+                {
+                    "url": "http://iot.wnet.wn/automation_api/logical-device/iot.woodshed_01.tempOutside/data",
+                    "requestType": "GET",
+                    "dataType": "json"
+                },
+                {
+                    "url": "http://iot.wnet.wn/automation_api/logical-device/iot.woodshed_01.controlBox/data",
+                    "requestType": "GET",
+                    "dataType": "json"
+                },
+                {
+                    "url": "http://iot.wnet.wn/automation_api/logical-device/iot.recroom_01.woodstove/data",
+                    "requestType": "GET",
+                    "dataType": "json"
+                },
+                {
+                    "url": "http://iot.wnet.wn/automation_api/logical-device/iot.aggregates.spatialAverageInside/data",
+                    "requestType": "GET",
+                    "dataType": "json"
+                },
+                {
+                    "url": "http://192.168.1.23/read",
+                    "requestType": "GET",
+                    "dataType": "json",
+                    "deviceName": "Garage ESP8266"
+                }
+            ],
+            "plugins": [
+                {
+                    "file": "onkelHans.js"
+                }
+            ],
+            "targets": [
+                {
+                    "url": "https://drw.spdns.de/wff/temperatur.php",
+                    "requestType": "POST",
+                    "logResponse": true
+                }
+            ],
+            "interval": 180000,
+            "logPayload": true
+        }
+    ]
+}
