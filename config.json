@@ -39,7 +39,7 @@
                 {
                     "url": "https://drw.spdns.de/wff/temperatur.php",
                     "requestType": "POST",
-                    "logResponse": true
+                    "logResponse": false
                 }
             ],
             "interval": 180000,
