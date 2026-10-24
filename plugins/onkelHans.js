@@ -59,9 +59,6 @@ module.exports = async (data) => {
     const payload = {
         id: "JoWe",
         timestamp: Date.now(),
-        note: "Die Toplevel Felder 'tempC' und 'locationId' werden demnaechst nicht mehr uebertragen. Bitte die Daten aus dem 'data' Feld auslesen.",
-        locationId: "loc-outside",
-        tempC: outsideTemp,
         data: dataItems
     };
 
